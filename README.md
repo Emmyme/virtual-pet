@@ -82,6 +82,13 @@ virtual-pet/
 - **Bubble Tea**: Terminal UI framework
 - **Lipgloss**: Terminal styling library
 
+### Dependencies
+
+This project uses the following open-source libraries:
+
+- **[Bubble Tea](https://github.com/charmbracelet/bubbletea)** by Charm - A powerful framework for building terminal user interfaces
+- **[Lipgloss](https://github.com/charmbracelet/lipgloss)** by Charm - Style definitions for nice terminal layouts and colors
+
 ### Key Features
 
 - Concurrent programming with goroutines and channels
