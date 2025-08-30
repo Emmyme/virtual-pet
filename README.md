@@ -105,7 +105,6 @@ This project uses the following open-source libraries:
 **Unicode characters showing as boxes:**
 
 - Update your terminal font to support Unicode
-- Use a font like "Cascadia Code" or "Fira Code"
 
 **Application not responding:**
 
