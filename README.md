@@ -86,7 +86,7 @@ virtual-pet/
 
 This project uses the following open-source libraries:
 
-- **[Bubble Tea](https://github.com/charmbracelet/bubbletea)** by Charm - A powerful framework for building terminal user interfaces
+- **[Bubble Tea](https://github.com/charmbracelet/bubbletea)** by Charm - A framework for building terminal user interfaces
 - **[Lipgloss](https://github.com/charmbracelet/lipgloss)** by Charm - Style definitions for nice terminal layouts and colors
 
 ### Key Features
