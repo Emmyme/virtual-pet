@@ -117,4 +117,4 @@ This project is licensed under the MIT License.
 
 ---
 
-_Enjoy taking care of your virtual pet!_
+_Have fun!_
