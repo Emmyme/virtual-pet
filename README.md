@@ -2,7 +2,10 @@
 
 A simple terminal-based virtual pet game built with Go, featuring real-time pet interactions and ASCII art.
 
+
 ## Features
+
+![Gameplay](assets/image3.png)
 
 - Two pet types: cat or bunny
 - Real-time stats: hunger, happiness, and energy bars
@@ -34,11 +37,15 @@ go run main.go
 
 ## How to Play
 
+
 ### Getting Started
 
 1. Enter your pet's name and press Enter
 2. Use arrow keys to select between Cat or Bunny, then press Enter
 3. Use the following commands to care for your pet:
+
+![Pet Name](assets/image1.png)
+![Choose Pet](assets/image2.png)
 
 ### Commands
 
@@ -59,6 +66,7 @@ go run main.go
 
 - Pets automatically fall asleep when energy reaches 0
 - After 5 minutes of sleep, pets wake up with full energy
+
 
 ## Project Structure
 
